@@ -1,0 +1,4 @@
+compound_id,library_name,smiles,similarity,vina_docking_score
+TEST-CMP-001,Drug The Whole Genome,CCO,0.9123,-6.24
+TEST-CMP-002,Drug The Whole Genome,CCN,0.8871,-5.82
+TEST-CMP-BAD,Drug The Whole Genome,,not-a-number,-5.10

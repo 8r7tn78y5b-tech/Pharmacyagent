@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: pharmacyagent
+    runtime: node
+    plan: free
+    buildCommand: "node --version"
+    startCommand: "node site/server.js"
+    envVars:
+      - key: SHAIYAN_PUBLIC_ACCESS
+        value: "1"
+      - key: SHAIYAN_DATA_DIR
+        value: /tmp/pharmacyagent-data
+      - key: SHAIYAN_SECURE_COOKIE
+        value: "0"
+
+# 说明：
+# 1. 免费 Render 实例会休眠，且 /tmp 不是持久磁盘；服务重建或重启后演示数据可能清空。
+# 2. 如需长期保存科研项目，请升级为带 Persistent Disk 的实例，
+#    将磁盘挂载到 /var/data，并把 SHAIYAN_DATA_DIR 改为 /var/data。
+# 3. 公开免登录模式下任何人共享同一套项目和上传文件；正式科研使用建议改回内部账号模式。

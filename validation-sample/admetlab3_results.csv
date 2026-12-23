@@ -1,0 +1,3 @@
+Molecule Name,SMILES,hERG blocker,DILI,Ames mutagenicity,LogS
+TEST-CMP-001,CCO,0.12,0.21,0.08,-0.82
+UNKNOWN-TEST,CCC,0.55,0.44,0.23,-2.10

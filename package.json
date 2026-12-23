@@ -1,0 +1,14 @@
+{
+  "name": "pharmacyagent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "面向药学生物医学科研人员的公开免登录虚拟筛选工作台",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node site/server.js",
+    "test": "node tests/run-offline-tests.mjs",
+    "test:online": "node tests/backend-smoke.mjs"
+  }
+}

@@ -1,0 +1,11 @@
+你收到的是一个中文 Node.js 24 虚拟筛选网站交接包。请先完整阅读根目录的 AI-START-HERE.md，然后按以下顺序操作：
+
+1. 检查 node --version，确认是 Node.js 24 或更高版本。
+2. 运行 node tests/run-offline-tests.mjs，确认离线验收全部通过。
+3. 启动网站：Windows 用 OPEN-WINDOWS.cmd；Linux/macOS 运行 bash START-LINUX-MAC.sh；也可以进入 site 后运行 node server.js。
+4. 打开 http://127.0.0.1:4173，确认无需登录即可直接进入工作台。
+5. 如果有外网，再运行 node tests/backend-smoke.mjs；如果没有外网，明确说明联网验收未执行。
+
+请遵守 AI-START-HERE.md 中的业务边界：DrugCLIP、HADDOCK、HDOCK、GROMACS、ADMETlab 是半自动人工桥接，不得自动登录第三方网站、伪造结果或绕过权限。不要删除或重置已有的 site/data。
+
+完成后请告诉我：访问地址、Node 版本、离线/联网测试结果、公开免登录模式是否生效，以及当前哪些模块可用、哪些仍需人工到外部工具运行。
